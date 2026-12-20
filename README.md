@@ -7,9 +7,13 @@ I'm an aspiring Data Analyst interested in transforming raw data into meaningful
 🛠️ Skills & Tools
 
 • Spreadsheets: Microsoft Excel (formulas, Pivot Tables, charts, data cleaning)
+
 • Databases: SQL, MySQL (joins, subqueries, aggregations)
+
 • Programming: Python (Pandas, NumPy, Matplotlib)
+
 • Visualization: Power BI, Tableau
+
 • Core Skills: Data cleaning, exploratory data analysis, dashboard creation, reporting
 
 
